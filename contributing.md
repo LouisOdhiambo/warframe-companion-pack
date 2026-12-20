@@ -226,4 +226,4 @@ simply how these tools work in practice.
 
 ---
 
-*warframe-companion-pack · Updated 2026-12-19 · Shared under the MIT License*
+*warframe-companion-pack · Updated 2026-12-20 · Shared under the MIT License*
